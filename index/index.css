@@ -1,0 +1,63 @@
+body {
+  background: linear-gradient(135deg, #6fb9ed 0%, #f943c5 100%);
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+p {
+  font-weight: bolder;
+  font-size: 2em;
+}
+
+
+form {
+  background-color: #fff;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 30px;
+}
+input {
+  margin-bottom: 30px;
+  border: 1px solid #8b8b8b;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+
+
+input[type="email"],
+input[type="password"],
+input[type="date"] {
+  width: 100%;
+  min-width: 450px;
+}
+
+.name-input {
+  display: flex;
+  gap: 60px;
+  width: 100%;
+}
+
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+}
+
+
+.btn {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
